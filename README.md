@@ -38,6 +38,12 @@ Ctrl+b d
 - Don’t run Jupyter Notebooks on the workstation.
 - Don’t leave Docker containers running after training.
 
+### Time Usage
+
+- Students can only run for 24 hours max.
+- First come, first serve.
+- Only 2 groups can run a process at the same time in a workstation.
+
 ### Troubleshooting
 
 - Cannot reattach to `tmux`: list sessions with `tmux ls`, then attach with `tmux attach -t <index>`.
